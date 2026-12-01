@@ -56,7 +56,7 @@ A daily weather tracker for 12 dream beach and city getaways. Every day a GitHub
 | `tests/test_parse.py`, `tests/test_history.py`, `tests/test_moves.py`, `tests/test_issue.py` | Unit tests for parsing, history building, the move rule and the Issue logic. |
 | `tests/conftest.py` | Shared test fixtures. |
 | `pytest.ini`, `requirements-dev.txt` | pytest configuration and the dev dependency (`pytest`). |
-| `.github/workflows/daily.yml` | Runs daily at 12:00 UTC (and on demand): `python -m tracker run`, then `python -m tracker issue`, then commits `data/raw`, `data/history.csv`, `data/status.json`. |
+| `.github/workflows/daily.yml` | Runs daily at 06:17 UTC, with a backup run at 15:43 UTC (and on demand): `python -m tracker run`, then `python -m tracker issue`, then commits `data/raw`, `data/history.csv`, `data/status.json`. |
 | `.github/workflows/tests.yml` | Runs the tests on every push; this is the badge at the top. |
 | `.gitattributes`, `.gitignore` | LF line endings (gzip files binary); ignores Python caches. |
 
