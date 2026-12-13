@@ -299,15 +299,15 @@ date,item_id,item,source,country,region,vibe,temp_high_f,temp_low_f,precip_in,uv
 2026-12-12,santorini,Santorini,open-meteo,Greece,Europe,beach,63.8,55.9,0.335,3.0,15.9,6.52
 2026-12-12,tokyo,Tokyo,open-meteo,Japan,Asia,city,57.5,41.3,0.0,1.6,4.4,7.41
 2026-12-12,tulum,Tulum,open-meteo,Mexico,North America,beach,83.5,72.6,0.154,6.0,13.0,10.27
-2026-12-13,amalfi,Amalfi Coast,open-meteo,Italy,Europe,beach,57.4,39.6,0.0,2.6,4.9,8.19
-2026-12-13,bali,Bali (Denpasar),open-meteo,Indonesia,Asia,beach,89.2,76.0,0.374,9.0,5.4,10.24
-2026-12-13,bora-bora,Bora Bora,open-meteo,French Polynesia,Oceania,beach,74.7,73.1,0.0,8.0,23.4,11.74
-2026-12-13,cabo,Cabo San Lucas,open-meteo,Mexico,North America,beach,82.4,64.0,0.0,5.6,7.4,10.43
-2026-12-13,dubai,Dubai,open-meteo,UAE,Middle East,city,76.7,64.5,0.0,5.15,7.4,10.0
-2026-12-13,maldives,Maldives (Malé),open-meteo,Maldives,Asia,beach,82.2,79.3,0.673,6.85,15.5,9.37
-2026-12-13,maui,Maui (Wailea),open-meteo,USA,North America,beach,79.4,67.7,0.016,5.9,9.2,10.33
-2026-12-13,nassau,Nassau,open-meteo,Bahamas,Caribbean,beach,81.5,71.2,0.0,4.75,16.9,2.16
-2026-12-13,paris,Paris,open-meteo,France,Europe,city,54.3,45.7,0.024,1.15,9.8,3.05
-2026-12-13,santorini,Santorini,open-meteo,Greece,Europe,beach,56.4,49.6,0.035,3.05,23.1,8.92
-2026-12-13,tokyo,Tokyo,open-meteo,Japan,Asia,city,50.7,43.3,0.839,0.95,5.0,4.69
-2026-12-13,tulum,Tulum,open-meteo,Mexico,North America,beach,84.6,75.2,0.26,6.0,14.0,10.66
+2026-12-13,amalfi,Amalfi Coast,open-meteo,Italy,Europe,beach,57.3,38.8,0.0,2.55,4.5,8.19
+2026-12-13,bali,Bali (Denpasar),open-meteo,Indonesia,Asia,beach,86.9,74.9,1.965,9.0,6.8,9.99
+2026-12-13,bora-bora,Bora Bora,open-meteo,French Polynesia,Oceania,beach,74.9,73.1,0.0,8.0,19.5,11.63
+2026-12-13,cabo,Cabo San Lucas,open-meteo,Mexico,North America,beach,82.8,64.5,0.0,5.6,10.1,10.43
+2026-12-13,dubai,Dubai,open-meteo,UAE,Middle East,city,76.5,64.2,0.0,5.15,7.2,10.01
+2026-12-13,maldives,Maldives (Malé),open-meteo,Maldives,Asia,beach,83.8,80.9,0.256,7.2,15.5,10.88
+2026-12-13,maui,Maui (Wailea),open-meteo,USA,North America,beach,77.4,68.0,0.0,5.45,9.1,10.26
+2026-12-13,nassau,Nassau,open-meteo,Bahamas,Caribbean,beach,82.0,71.5,0.0,4.65,17.5,8.82
+2026-12-13,paris,Paris,open-meteo,France,Europe,city,54.2,47.2,0.02,1.1,9.7,0.73
+2026-12-13,santorini,Santorini,open-meteo,Greece,Europe,beach,56.4,50.0,0.035,3.05,22.0,8.92
+2026-12-13,tokyo,Tokyo,open-meteo,Japan,Asia,city,51.2,43.2,0.646,0.95,4.0,4.81
+2026-12-13,tulum,Tulum,open-meteo,Mexico,North America,beach,85.6,77.1,0.181,6.05,15.2,10.66
