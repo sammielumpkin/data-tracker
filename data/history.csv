@@ -467,3 +467,15 @@ date,item_id,item,source,country,region,vibe,temp_high_f,temp_low_f,precip_in,uv
 2026-12-26,santorini,Santorini,open-meteo,Greece,Europe,beach,58.8,53.6,0.193,3.0,9.1,7.14
 2026-12-26,tokyo,Tokyo,open-meteo,Japan,Asia,city,43.5,30.3,0.0,2.3,6.0,1.79
 2026-12-26,tulum,Tulum,open-meteo,Mexico,North America,beach,76.8,69.3,0.039,2.4,10.1,2.93
+2026-12-27,amalfi,Amalfi Coast,open-meteo,Italy,Europe,beach,56.4,40.8,0.0,2.55,3.5,8.14
+2026-12-27,bali,Bali (Denpasar),open-meteo,Indonesia,Asia,beach,87.9,77.7,0.445,9.3,13.3,9.19
+2026-12-27,bora-bora,Bora Bora,open-meteo,French Polynesia,Oceania,beach,75.7,73.1,0.74,7.8,18.6,7.25
+2026-12-27,cabo,Cabo San Lucas,open-meteo,Mexico,North America,beach,87.0,66.2,0.0,5.65,7.1,10.09
+2026-12-27,dubai,Dubai,open-meteo,UAE,Middle East,city,74.9,61.6,0.0,5.05,10.5,9.88
+2026-12-27,maldives,Maldives (Malé),open-meteo,Maldives,Asia,beach,84.2,82.4,0.012,8.3,16.8,11.31
+2026-12-27,maui,Maui (Wailea),open-meteo,USA,North America,beach,79.8,67.9,0.0,6.0,19.5,10.25
+2026-12-27,nassau,Nassau,open-meteo,Bahamas,Caribbean,beach,83.0,71.4,0.0,5.2,8.8,9.69
+2026-12-27,paris,Paris,open-meteo,France,Europe,city,51.7,46.9,0.012,1.05,8.5,0.6
+2026-12-27,santorini,Santorini,open-meteo,Greece,Europe,beach,54.9,51.8,0.461,0.4,22.9,0.0
+2026-12-27,tokyo,Tokyo,open-meteo,Japan,Asia,city,45.7,31.0,0.0,3.05,2.1,8.84
+2026-12-27,tulum,Tulum,open-meteo,Mexico,North America,beach,78.4,69.1,0.307,3.65,10.6,10.0
