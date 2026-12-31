@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-31T14:40:35Z",
+  "run_time": "2026-12-31T21:31:24Z",
   "first_run_date": "2026-11-17",
   "days_with_success": 44,
   "items": 12,
@@ -8,8 +8,8 @@
   "sources": [
     {
       "name": "open-meteo",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0
     }
   ]
 }
